@@ -28,13 +28,15 @@ To shut down and remove the CIS development environment:
 
 ## Zookeeper
 
+The Zookeeper instance is running and available at localhost:32181
+
 ## Kafka Broker
 
-
+A single Kafka Broker is running and available at PLAINTEXT://localhost:9092
 
 ## Schema Registry
 
-The [Kafka Schema Registry] is reachable at http://localhost:8081
+The [Kafka Schema Registry](https://docs.confluent.io/current/schema-registry/docs/index.html) is reachable at http://localhost:8081
 
 ## Kafka Connect
 
